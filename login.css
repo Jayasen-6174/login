@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.main{
+    background-image: url(img.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    opacity: 0.9;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo i{
+    color: gray;
+}
+.logo h1{
+    color: orangered;
+}
+.navlink{
+    font-size: 20px;
+    font-weight: bold;
+}
+.navlink ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    color: rgb(0, 0, 0);
+}
+.navlink ul li a{
+    text-decoration: none;
+    color: white;
+}
+.navlink ul li a:hover{
+    color: orangered;
+}
+.srch{
+    font-size: 20px;
+    font-weight: bold;
+    /* color: white; */
+    text-align: center;
+    padding: 5px;
+    height:40px;
+    width: 200px;
+    /* background: transparent; */
+    border: 1px solid orangered;
+}
+.btn{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    height:40px;
+    width: 160px;
+    background: orangered;
+    border: 1px solid white;
+    color: white;
+}
+span{
+    color: orangered;
+}
+.left{
+    font-size: 30px;
+    padding-top: 50px;
+    padding-left: 30px;
+}
+.left h1{
+    color: white;
+}
+.left p{
+    color: white;
+    font-size: 20px;
+}
+.left .join a button{
+    background-color: orangered;
+    color: black;
+    width: 90px;
+    height: 20px;
+    border: 1px solid orangered;
+    text-align: center;
+    border-radius: 6px;
+}
+.right{
+    background-color: black;
+    width: 20%;
+    text-align: center;
+}
+.right .card h3{
+    background-color: white;
+    color: orangered;
+    width:180px;
+    margin-top:30px;
+    text-align: center;
+    border-radius:6px;
+    margin-left: 30px;
+}
+.mid{
+    display: flex;
+    gap: 550px;
+    padding: 30px;
+}
+.card input{
+    text-align: center;
+    background:transparent;
+    border-bottom: 1px solid #ff7200;
+    color: white;
+    letter-spacing: 1px;
+    border-top:none;
+    border-left:none;
+    border-right:none;
+}
+.card p,h6{
+    color:white;
+}
+.card p{
+    margin-top: 40px;
+}
+.right .card p span{
+    color:orangered;
+}
+.mid .icons{
+    color: white;
+    margin-top: 40px;
+}
+.icons i:hover{
+    color: orangered;
+}
+.card button{
+    background-color: orangered;
+    color: black;
+    width: 50%;
+    border:1px solid orangered;
+    border-radius: 6px;
+}
